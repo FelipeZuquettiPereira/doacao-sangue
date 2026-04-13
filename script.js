@@ -21,7 +21,7 @@ document.getElementById("DoacaoSangue").addEventListener("submit", function(e){
     if(peso < 50)return alert("Peso minimo: 50 KG");
     if(idade < 16) return alert("Idade minima: 16 anos");
 
- document.getElementById("resultado").innerHTML = "Dados enviados com sucesso meu nobre, e seu nome é: "+ nome[0] + x[2];
+ document.getElementById("resultado").innerHTML = "Dados enviados com sucesso meu nobre, e seu nome é: "+ nome + x[2];
 
 
 });
